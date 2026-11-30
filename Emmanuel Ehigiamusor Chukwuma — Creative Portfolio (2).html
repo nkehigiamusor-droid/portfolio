@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emmanuel Ehigiamusor Chukwuma | Short-Form Video Editor, AI Producer & Visual Localization</title>
+  <meta name="description" content="Portfolio of Emmanuel Ehigiamusor Chukwuma — Short-Form Video Editor, UGC & AI Creative Producer, and Visual Localization Specialist.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#07080B',
+            surface: '#111319',
+            card: '#161922',
+            brandIndigo: '#6366F1',
+            brandCyan: '#22D3EE',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #07080B;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Studio Grid Background */
+    .studio-grid {
+      background-size: 44px 44px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+
+    /* Glassmorphism Surface */
+    .glass {
+      background: rgba(22, 25, 34, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-hover {
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .glass-hover:hover {
+      border-color: rgba(34, 211, 238, 0.38);
+      transform: translateY(-3px);
+      box-shadow: 0 20px 40px -20px rgba(34, 211, 238, 0.22);
+    }
+
+    /* Gradient Text */
+    .hero-gradient-text {
+      background: linear-gradient(135deg, #FFFFFF 0%, #C7D2FE 48%, #22D3EE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Ambient Glows */
+    .ambient-glow {
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(34, 211, 238, 0.08) 45%, rgba(7, 8, 11, 0) 72%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandCyan selection:text-obsidian">
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"
+       class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="glass px-5 py-3.5 rounded-2xl shadow-2xl border border-brandCyan/40 flex items-center gap-3 text-sm font-medium text-white">
+      <span class="w-2.5 h-2.5 rounded-full bg-brandCyan animate-pulse"></span>
+      <span id="toast-msg">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Sticky Glass Navigation Bar -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/80 backdrop-blur-xl border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brandIndigo to-brandCyan flex items-center justify-center font-display font-bold text-obsidian text-base shadow-lg shadow-brandIndigo/25">
+          EC
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-white text-sm sm:text-base tracking-tight block">
+            Emmanuel E. Chukwuma
+          </span>
+          <span class="text-[11px] text-slate-400 hidden sm:block">
+            Video Editor • AI Producer • Localization
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#showreel" class="hover:text-brandCyan transition-colors">Featured Work</a>
+        <a href="#stack" class="hover:text-brandCyan transition-colors">Tech Stack</a>
+        <a href="#services" class="hover:text-brandCyan transition-colors">Services</a>
+        <a href="#contact" class="hover:text-brandCyan transition-colors">Contact</a>
+      </nav>
+
+      <!-- Primary & Secondary Header CTAs -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs sm:text-sm font-semibold text-white transition-all">
+          <i class="fas fa-play text-brandCyan text-xs"></i>
+          <span>Watch Showreel</span>
+        </a>
+
+        <a href="#contact"
+           class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brandIndigo to-brandCyan hover:brightness-110 text-obsidian font-bold text-sm shadow-lg shadow-brandIndigo/25 transition-all">
+          <span>Hire Me</span>
+          <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-toggle" type="button" aria-label="Open navigation menu"
+                class="lg:hidden p-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-slate-200 hover:text-white">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-surface border-b border-white/10 px-5 py-5 space-y-3">
+      <a href="#showreel" class="mobile-link block py-2 text-sm font-medium text-slate-200 hover:text-brandCyan">Featured Work &amp; Showreel</a>
+      <a href="#stack" class="mobile-link block py-2 text-sm font-medium text-slate-200 hover:text-brandCyan">Creative Tech Stack</a>
+      <a href="#services" class="mobile-link block py-2 text-sm font-medium text-slate-200 hover:text-brandCyan">Services &amp; Engagement</a>
+      <a href="#contact" class="mobile-link block py-2 text-sm font-medium text-slate-200 hover:text-brandCyan">Contact &amp; Brief Builder</a>
+      <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
+        <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+           class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-white/[0.07] border border-white/10 text-sm font-semibold text-brandCyan">
+          <i class="fab fa-google-drive"></i>
+          <span>Open Google Drive Reel</span>
+        </a>
+        <a href="#contact"
+           class="mobile-link flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-brandIndigo to-brandCyan text-obsidian font-bold text-sm">
+          <span>Hire Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 studio-grid overflow-hidden">
+    <div class="ambient-glow absolute -top-28 left-1/2 -translate-x-1/2 w-[760px] h-[760px] pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <!-- Live Availability Badge -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass text-xs sm:text-sm text-slate-300 mb-7">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+          </span>
+          <span>Available for Remote Contracts, Paid Ad Campaigns &amp; AI Creative Production</span>
+        </div>
+
+        <!-- Name Eyebrow -->
+        <p class="font-display text-sm sm:text-base uppercase tracking-[0.22em] text-brandCyan font-semibold mb-3">
+          Emmanuel Ehigiamusor Chukwuma
+        </p>
+
+        <!-- Headline -->
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.07] hero-gradient-text mb-6">
+          Short-Form Video Editor, UGC &amp; AI Creative Producer
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-9">
+          I turn the first 1.5 seconds into scroll-stopping retention. Combining <span class="text-white font-medium">AI-assisted video &amp; image generation</span>, beat-synced ad pacing, and cultural visual localization across <span class="text-brandCyan font-semibold">9:16, 1:1, and 16:9</span> formats.
+        </p>
+
+        <!-- Primary Hero Actions -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+          <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-r from-brandIndigo via-indigo-400 to-brandCyan hover:brightness-110 text-obsidian font-bold text-sm sm:text-base shadow-xl shadow-brandIndigo/25 transition-all">
+            <i class="fab fa-google-drive text-lg"></i>
+            <span>Open Google Drive Showreel</span>
+            <i class="fas fa-arrow-up-right-from-square text-xs opacity-80"></i>
+          </a>
+
+          <button type="button" id="hero-copy-email"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl glass hover:bg-white/[0.1] text-white font-semibold text-sm sm:text-base transition-all">
+            <i class="far fa-copy text-brandCyan"></i>
+            <span>Copy Email</span>
+          </button>
+
+          <button type="button" id="hero-copy-phone"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl glass hover:bg-white/[0.1] text-white font-semibold text-sm sm:text-base transition-all">
+            <i class="fab fa-whatsapp text-emerald-400"></i>
+            <span>Copy Phone</span>
+          </button>
+        </div>
+
+        <!-- Production Highlights Strip -->
+        <div class="mt-14 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="glass rounded-2xl p-4">
+            <div class="font-display text-xl sm:text-2xl font-bold text-white">1.0s Hook</div>
+            <div class="text-xs text-slate-400 mt-1">High-Retention Ad Pacing</div>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <div class="font-display text-xl sm:text-2xl font-bold text-brandCyan">9:16 • 1:1 • 16:9</div>
+            <div class="text-xs text-slate-400 mt-1">Multi-Ratio Master Exports</div>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <div class="font-display text-xl sm:text-2xl font-bold text-white">AI + Adobe</div>
+            <div class="text-xs text-slate-400 mt-1">Veo, Runway, Kling &amp; Premiere</div>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <div class="font-display text-xl sm:text-2xl font-bold text-indigo-400">Localization</div>
+            <div class="text-xs text-slate-400 mt-1">Cultural &amp; Visual QA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Featured Work / Showreel Gallery -->
+  <section id="showreel" class="py-20 sm:py-28 bg-surface border-y border-white/[0.06]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header + Category Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-brandCyan">Showreel &amp; Case Studies</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Interactive Featured Work</h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-xl">
+            Filter by discipline, inspect interactive aspect-ratio previews, or launch the full high-bitrate videos in my Google Drive folder.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="filter-bar" class="flex flex-wrap gap-2">
+          <button type="button" data-category="all"
+                  class="filter-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brandIndigo text-white shadow-lg shadow-brandIndigo/25 transition-all">
+            All
+          </button>
+          <button type="button" data-category="ugc"
+                  class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/[0.1] transition-all">
+            Short-Form Ads &amp; UGC
+          </button>
+          <button type="button" data-category="ai"
+                  class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/[0.1] transition-all">
+            AI Video &amp; Visuals
+          </button>
+          <button type="button" data-category="localization"
+                  class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/[0.1] transition-all">
+            Localization &amp; Image Editing
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="work-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Rendered via JS -->
+      </div>
+
+      <!-- Full Google Drive Banner -->
+      <div class="mt-12 glass rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-brandCyan/20">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <div class="w-14 h-14 rounded-2xl bg-brandCyan/10 border border-brandCyan/30 flex items-center justify-center text-brandCyan text-2xl shrink-0">
+            <i class="fab fa-google-drive"></i>
+          </div>
+          <div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white">Full Video Portfolio &amp; Raw Reference Cuts</h3>
+            <p class="text-slate-400 text-xs sm:text-sm mt-1">
+              Access every edited Reel, AI commercial sample, and localized visual sequence directly in Google Drive.
+            </p>
+          </div>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+           class="w-full md:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white hover:bg-brandCyan text-obsidian font-bold text-sm transition-all shrink-0">
+          <span>View All Videos on Drive</span>
+          <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative Tech Stack & Capabilities -->
+  <section id="stack" class="py-20 sm:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-400">Tools &amp; Workflow Mastery</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Creative Tech Stack &amp; Capabilities</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          A modern hybrid pipeline pairing next-generation AI video/image models with industry-standard Adobe post-production tools.
+        </p>
+      </div>
+
+      <!-- 7 Core Tools Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- 1. Google Veo & Flow -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-brandCyan/15 border border-brandCyan/30 flex items-center justify-center text-brandCyan text-lg mb-4">
+            <i class="fas fa-film"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Google Veo &amp; Flow</h3>
+          <p class="text-xs text-brandCyan font-medium mt-0.5 mb-2.5">Cinematic AI Filmmaking</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Directing realistic camera motion, cohesive scene continuity, and natural lighting sequences for travel and lifestyle storytelling.
+          </p>
+        </div>
+
+        <!-- 2. Runway -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center text-indigo-400 text-lg mb-4">
+            <i class="fas fa-wand-magic-sparkles"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Runway</h3>
+          <p class="text-xs text-indigo-400 font-medium mt-0.5 mb-2.5">Gen-Video &amp; Motion Control</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Image-to-video animation, camera brush control, and seamless visual extensions that turn static frames into dynamic B-roll.
+          </p>
+        </div>
+
+        <!-- 3. Kling -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 text-lg mb-4">
+            <i class="fas fa-user-check"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Kling</h3>
+          <p class="text-xs text-purple-400 font-medium mt-0.5 mb-2.5">Character &amp; Action Consistency</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Generating expressive human movement, consistent character poses across multiple shots, and fluid product interactions.
+          </p>
+        </div>
+
+        <!-- 4. CapCut -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-lg mb-4">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">CapCut</h3>
+          <p class="text-xs text-emerald-400 font-medium mt-0.5 mb-2.5">High-Velocity Social &amp; UGC</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Rapid beat-synced pacing, trend-native kinetic captions, punchy zoom hooks, and agile A/B ad hook variations.
+          </p>
+        </div>
+
+        <!-- 5. Adobe Firefly -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-lg mb-4">
+            <i class="fas fa-sparkles"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Adobe Firefly</h3>
+          <p class="text-xs text-amber-400 font-medium mt-0.5 mb-2.5">Commercially Safe Gen-AI</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Generative fill, aspect-ratio outpainting (9:16 to 16:9), and clean scene expansion with licensing peace of mind.
+          </p>
+        </div>
+
+        <!-- 6. Adobe Premiere Pro -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400 text-lg mb-4">
+            <i class="fas fa-sliders"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Adobe Premiere Pro</h3>
+          <p class="text-xs text-violet-400 font-medium mt-0.5 mb-2.5">Master Timeline &amp; Audio Sync</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Precision multi-track assembly, voiceover/music/SFX mixing, motion typography, and multi-aspect-ratio master exports.
+          </p>
+        </div>
+
+        <!-- 7. Adobe Photoshop -->
+        <div class="glass glass-hover rounded-3xl p-6">
+          <div class="w-11 h-11 rounded-2xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 text-lg mb-4">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Adobe Photoshop</h3>
+          <p class="text-xs text-sky-400 font-medium mt-0.5 mb-2.5">Localization &amp; Compositing</p>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Pixel-accurate retouching, prop/signage localization, perspective matching, and custom keyframe preparation for AI video.
+          </p>
+        </div>
+
+        <!-- 8. Workflow Summary Card -->
+        <div class="rounded-3xl p-6 bg-gradient-to-br from-brandIndigo/20 via-card to-brandCyan/15 border border-brandCyan/30 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-brandCyan">Delivery Standard</span>
+            <h3 class="font-display text-lg font-bold text-white mt-1">Built for Global Scale</h3>
+            <ul class="text-xs text-slate-300 space-y-2 mt-3">
+              <li><i class="fas fa-check text-brandCyan mr-2"></i>Beat-synced rhythmic cuts</li>
+              <li><i class="fas fa-check text-brandCyan mr-2"></i>Character &amp; prop consistency</li>
+              <li><i class="fas fa-check text-brandCyan mr-2"></i>9:16, 1:1 &amp; 16:9 safe zones</li>
+              <li><i class="fas fa-check text-brandCyan mr-2"></i>Verified music &amp; AI licensing</li>
+            </ul>
+          </div>
+          <a href="#services" class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-brandCyan hover:underline">
+            <span>Explore Engagement Models</span>
+            <i class="fas fa-arrow-right text-[10px]"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Engagement Models Section -->
+  <section id="services" class="py-20 sm:py-28 bg-surface border-y border-white/[0.06]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-brandCyan">How We Can Work Together</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Services &amp; Engagement Models</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          Flexible per-video, batch campaign, or ongoing 1099/contractor packages tailored to your creative roadmap.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <!-- Service 1 -->
+        <div class="glass glass-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-500/30 text-indigo-300 text-xs font-semibold">
+                Performance Creative
+              </span>
+              <i class="fas fa-mobile-screen-button text-indigo-400 text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Short-Form Video &amp; UGC Ads</h3>
+            <p class="text-slate-400 text-sm mt-2.5 leading-relaxed">
+              High-converting Reels, TikToks, and YouTube Shorts structured around 1-second visual hooks, pacing, and clear calls to action.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300 border-t border-white/10 pt-5">
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>15s–45s ad edits with A/B hook variations</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Motion typography, UI overlays &amp; dynamic captions</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Narration, beat-matched music &amp; SFX sync</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Delivered in 9:16, 1:1, and 16:9 aspect ratios</span>
+              </li>
+            </ul>
+          </div>
+          <button type="button" data-service="Short-Form Video & UGC Ads"
+                  class="select-service-btn mt-8 w-full py-3.5 rounded-xl bg-white/[0.07] hover:bg-brandIndigo text-white font-semibold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Request UGC / Ad Brief</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+
+        <!-- Service 2 (Highlighted) -->
+        <div class="glass glass-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between border border-brandCyan/40 relative">
+          <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-brandIndigo to-brandCyan text-obsidian text-[11px] font-bold uppercase tracking-wider shadow-lg">
+            Most Requested
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-brandCyan/15 border border-brandCyan/30 text-brandCyan text-xs font-semibold">
+                Generative Studio
+              </span>
+              <i class="fas fa-wand-magic-sparkles text-brandCyan text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">AI Video &amp; Visual Production</h3>
+            <p class="text-slate-400 text-sm mt-2.5 leading-relaxed">
+              Cinematic AI-generated commercials, travel hooks, and consistent character sequences finished with human editorial polish.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300 border-t border-white/10 pt-5">
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>End-to-end generation with Veo, Flow, Runway &amp; Kling</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Character, wardrobe &amp; prop consistency across shots</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Upscaling, color grading &amp; artifact cleanup</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Full soundscape &amp; commercial licensing compliance</span>
+              </li>
+            </ul>
+          </div>
+          <button type="button" data-service="AI Video & Visual Production"
+                  class="select-service-btn mt-8 w-full py-3.5 rounded-xl bg-gradient-to-r from-brandIndigo to-brandCyan hover:brightness-110 text-obsidian font-bold text-sm shadow-lg shadow-brandIndigo/20 transition-all flex items-center justify-center gap-2">
+            <span>Start AI Video Project</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass glass-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+                Global Adaptation
+              </span>
+              <i class="fas fa-globe text-emerald-400 text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Image Editing &amp; Localization</h3>
+            <p class="text-slate-400 text-sm mt-2.5 leading-relaxed">
+              Culturally authentic image sets, educational visual sequences, and localized ad adaptations for international markets.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300 border-t border-white/10 pt-5">
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Photoshop retouching, compositing &amp; Firefly outpainting</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Sequential framing, perspective &amp; state continuity</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Cultural authenticity &amp; on-screen text localization QA</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fas fa-circle-check text-brandCyan mt-1 text-xs"></i>
+                <span>Organized asset libraries &amp; multi-project delivery</span>
+              </li>
+            </ul>
+          </div>
+          <button type="button" data-service="Image Editing & Localization"
+                  class="select-service-btn mt-8 w-full py-3.5 rounded-xl bg-white/[0.07] hover:bg-emerald-500 hover:text-obsidian text-white font-semibold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Request Localization Brief</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quick Brief Builder Section -->
+  <section id="contact" class="py-20 sm:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Direct Contact & One-Click Copy Cards -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-brandCyan">Direct Contact</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Let’s Create Something Unforgettable</h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+              University of Delta (UNIDEL) alumnus working remotely with global teams, agencies, and founders. Copy my details below or build a quick project brief.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- Email Copy Card -->
+            <div class="glass rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-brandIndigo/15 border border-brandIndigo/30 text-indigo-400 flex items-center justify-center shrink-0">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs text-slate-400">Email Address</div>
+                  <a href="mailto:nkehigiamusor@gmail.com" class="text-sm sm:text-base font-semibold text-white hover:text-brandCyan truncate block">
+                    nkehigiamusor@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button type="button" data-copy="nkehigiamusor@gmail.com" data-label="Email"
+                      class="copy-trigger px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-brandCyan hover:text-obsidian text-xs font-bold text-white transition-all shrink-0 flex items-center gap-1.5">
+                <i class="far fa-copy"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <!-- Phone / WhatsApp Copy Card -->
+            <div class="glass rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0">
+                  <i class="fab fa-whatsapp text-lg"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400">Phone / WhatsApp</div>
+                  <a href="tel:08052219799" class="text-sm sm:text-base font-semibold text-white hover:text-emerald-400">
+                    08052219799
+                  </a>
+                </div>
+              </div>
+              <button type="button" data-copy="08052219799" data-label="Phone / WhatsApp"
+                      class="copy-trigger px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-emerald-400 hover:text-obsidian text-xs font-bold text-white transition-all shrink-0 flex items-center gap-1.5">
+                <i class="far fa-copy"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <!-- Google Drive Direct Link -->
+            <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+               class="glass glass-hover rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-3 group">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-brandCyan/15 border border-brandCyan/30 text-brandCyan flex items-center justify-center shrink-0">
+                  <i class="fab fa-google-drive"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400">Video Portfolio Folder</div>
+                  <div class="text-sm sm:text-base font-semibold text-white group-hover:text-brandCyan transition-colors">
+                    Google Drive Showreel
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-arrow-up-right-from-square text-slate-400 group-hover:text-brandCyan transition-colors"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Brief Builder Form -->
+        <div class="lg:col-span-7">
+          <form id="brief-form" class="glass rounded-3xl p-6 sm:p-8 space-y-5 border border-white/10">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+              <div>
+                <h3 class="font-display text-xl font-bold text-white">Quick Project Brief Builder</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Configure your deliverables and launch a pre-filled email or copy the brief.</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-brandCyan/10 text-brandCyan text-[11px] font-semibold">Fast Response</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="client-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name / Brand</label>
+                <input id="client-name" type="text" required placeholder="e.g., Sarah Chen — Growth Lead"
+                       class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brandCyan">
+              </div>
+              <div>
+                <label for="service-select" class="block text-xs font-semibold text-slate-300 mb-1.5">Engagement Type</label>
+                <select id="service-select"
+                        class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white focus:outline-none focus:border-brandCyan">
+                  <option value="Short-Form Video & UGC Ads">Short-Form Video &amp; UGC Ads</option>
+                  <option value="AI Video & Visual Production">AI Video &amp; Visual Production</option>
+                  <option value="Image Editing & Localization">Image Editing &amp; Localization</option>
+                  <option value="Ongoing Contract / Retainer">Ongoing Contract / Retainer</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-xs font-semibold text-slate-300 mb-2">Deliverable Aspect Ratios</span>
+              <div class="flex flex-wrap gap-2.5">
+                <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian/80 border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-brandCyan/40">
+                  <input type="checkbox" name="ratios" value="9:16 (Reels/TikTok/Shorts)" checked class="accent-brandCyan">
+                  <span>9:16 Vertical</span>
+                </label>
+                <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian/80 border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-brandCyan/40">
+                  <input type="checkbox" name="ratios" value="1:1 (Social Feed)" class="accent-brandCyan">
+                  <span>1:1 Square</span>
+                </label>
+                <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian/80 border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-brandCyan/40">
+                  <input type="checkbox" name="ratios" value="16:9 (YouTube/Web)" class="accent-brandCyan">
+                  <span>16:9 Widescreen</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label for="brief-notes" class="block text-xs font-semibold text-slate-300 mb-1.5">Project Scope, Hook Goals &amp; Timeline</label>
+              <textarea id="brief-notes" rows="4" required placeholder="Tell me about your product, target audience, number of videos/images, or desired turnaround..."
+                        class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brandCyan"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button type="submit"
+                      class="flex-1 py-4 px-6 rounded-2xl bg-gradient-to-r from-brandIndigo to-brandCyan hover:brightness-110 text-obsidian font-bold text-sm shadow-lg shadow-brandIndigo/25 transition-all flex items-center justify-center gap-2">
+                <i class="fas fa-paper-plane"></i>
+                <span>Send Brief via Email</span>
+              </button>
+              <button type="button" id="copy-brief-btn"
+                      class="py-4 px-5 rounded-2xl bg-white/[0.07] hover:bg-white/[0.12] border border-white/10 text-white font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                <i class="far fa-copy text-brandCyan"></i>
+                <span>Copy Brief Text</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/[0.08] bg-obsidian py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-5 text-xs text-slate-400">
+      <div class="text-center md:text-left">
+        &copy; <span id="current-year"></span> <span class="text-white font-semibold">Emmanuel Ehigiamusor Chukwuma</span> • Short-Form Video Editor, AI Producer &amp; Visual Localization Specialist.
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+           class="text-brandCyan hover:underline font-semibold inline-flex items-center gap-1.5">
+          <i class="fab fa-google-drive"></i>
+          <span>Google Drive Portfolio</span>
+        </a>
+        <span class="text-white/20">•</span>
+        <button type="button" data-copy="nkehigiamusor@gmail.com" data-label="Email" class="copy-trigger hover:text-white transition-colors">
+          nkehigiamusor@gmail.com
+        </button>
+        <span class="text-white/20">•</span>
+        <button type="button" data-copy="08052219799" data-label="Phone / WhatsApp" class="copy-trigger hover:text-white transition-colors">
+          08052219799
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Preview Modal -->
+  <div id="preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
+    <div class="glass max-w-xl w-full rounded-3xl p-6 sm:p-8 border border-white/15 relative shadow-2xl">
+      <button type="button" id="close-modal" aria-label="Close preview modal"
+              class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span id="modal-badge" class="px-3 py-1 rounded-full bg-brandCyan/15 border border-brandCyan/30 text-brandCyan text-xs font-semibold">
+          9:16 Vertical
+        </span>
+        <span id="modal-cat" class="px-3 py-1 rounded-full bg-white/5 text-slate-300 text-xs font-medium">
+          Category
+        </span>
+      </div>
+
+      <h3 id="modal-title" class="font-display text-2xl font-bold text-white">Project Title</h3>
+      <p id="modal-summary" class="text-slate-300 text-sm leading-relaxed mt-3">
+        Project breakdown summary.
+      </p>
+
+      <div class="mt-5 p-4 rounded-2xl bg-obsidian/90 border border-white/10 space-y-2.5">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Creative Pipeline &amp; Specs</div>
+        <p id="modal-stack" class="text-sm text-white font-medium"></p>
+        <p id="modal-deliverables" class="text-xs text-brandCyan"></p>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD" target="_blank" rel="noopener"
+           class="flex-1 inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-gradient-to-r from-brandIndigo to-brandCyan text-obsidian font-bold text-sm hover:brightness-110 transition-all">
+          <i class="fab fa-google-drive"></i>
+          <span>Watch Full Video in Drive</span>
+        </a>
+        <button type="button" id="close-modal-btn"
+                class="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const GOOGLE_DRIVE_PORTFOLIO = "https://drive.google.com/drive/folders/1ANDLXMI7Rd_yTq1Az_YInYtUu4adfTpD";
+
+    const showcaseItems = [
+      {
+        id: 1,
+        title: "15s Travel Hook & App Promo",
+        category: "ugc",
+        categoryName: "Short-Form Ads & UGC",
+        ratio: "9:16",
+        duration: "0:15",
+        gradient: "from-indigo-600/40 via-cyan-500/20 to-obsidian",
+        summary: "Thumb-stopping vertical travel campaign built with a 1-second destination reveal, beat-matched cuts, kinetic captions, and conversion CTA.",
+        stack: "CapCut • Premiere Pro • After Effects • Sound Design",
+        deliverables: "9:16 Reels/TikTok Master + 1:1 Social Cutdown"
+      },
+      {
+        id: 2,
+        title: "Cinematic AI Lifestyle & Character Reel",
+        category: "ai",
+        categoryName: "AI Video & Visuals",
+        ratio: "9:16",
+        duration: "0:20",
+        gradient: "from-cyan-500/35 via-indigo-600/25 to-obsidian",
+        summary: "Cohesive multi-shot AI sequence directing natural human movement, consistent wardrobe, and warm film color grading so AI footage feels organic.",
+        stack: "Google Veo & Flow • Kling • Runway • Premiere Pro",
+        deliverables: "9:16 Vertical Master • 60fps Upscaled"
+      },
+      {
+        id: 3,
+        title: "Multi-Pose Character & Cultural Scene Set",
+        category: "localization",
+        categoryName: "Localization & Image Editing",
+        ratio: "16:9",
+        duration: "Series",
+        gradient: "from-emerald-500/35 via-cyan-600/20 to-obsidian",
+        summary: "Instructional visual series engineered for strict character identity, prop continuity, perspective alignment, and authentic cultural details.",
+        stack: "Adobe Photoshop • Adobe Firefly • Visual Localization QA",
+        deliverables: "16:9 High-Res Layered Masters + Localized Variants"
+      },
+      {
+        id: 4,
+        title: "High-Retention UGC Product Breakdown",
+        category: "ugc",
+        categoryName: "Short-Form Ads & UGC",
+        ratio: "1:1",
+        duration: "0:22",
+        gradient: "from-purple-600/35 via-indigo-500/20 to-obsidian",
+        summary: "Square feed performance ad blending creator voiceover, clean UI callouts, rhythmic B-roll cutaways, and crisp audio leveling.",
+        stack: "Premiere Pro • After Effects • CapCut",
+        deliverables: "1:1 Feed Square + 9:16 Story Variant"
+      },
+      {
+        id: 5,
+        title: "Atmospheric AI Commercial Vista",
+        category: "ai",
+        categoryName: "AI Video & Visuals",
+        ratio: "16:9",
+        duration: "0:25",
+        gradient: "from-sky-500/35 via-blue-600/25 to-obsidian",
+        summary: "Widescreen visual spot combining generative camera sweeps, Adobe Firefly scene extensions, and immersive ambient soundscapes.",
+        stack: "Runway • Google Veo & Flow • Adobe Firefly • Premiere Pro",
+        deliverables: "16:9 Widescreen 4K Brand Spot"
+      },
+      {
+        id: 6,
+        title: "Cross-Market Ad Adaptation Suite",
+        category: "localization",
+        categoryName: "Localization & Image Editing",
+        ratio: "9:16",
+        duration: "0:18",
+        gradient: "from-amber-500/30 via-indigo-600/20 to-obsidian",
+        summary: "Multi-region campaign localization adapting on-screen typography, localized graphics, and safe-zone framing across all major social ratios.",
+        stack: "Adobe Photoshop • After Effects • Premiere Pro",
+        deliverables: "9:16, 1:1 & 16:9 Localized Campaign Bundle"
+      }
+    ];
+
+    const workGrid = document.getElementById("work-grid");
+    const filterTabs = document.querySelectorAll(".filter-tab");
+
+    function getAspectFrameDimensions(ratio) {
+      if (ratio === "9:16") return "w-28 h-48";
+      if (ratio === "1:1") return "w-36 h-36";
+      return "w-48 h-28";
+    }
+
+    function renderShowcase(activeCategory = "all") {
+      const items = activeCategory === "all"
+        ? showcaseItems
+        : showcaseItems.filter(item => item.category === activeCategory);
+
+      workGrid.innerHTML = items.map(item => `
+        <article class="glass glass-hover rounded-3xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <!-- Visual Aspect-Ratio Preview Stage -->
+            <div class="relative h-60 bg-gradient-to-br ${item.gradient} border-b border-white/[0.08] flex items-center justify-center p-6">
+              <div class="${getAspectFrameDimensions(item.ratio)} rounded-2xl bg-obsidian/80 border-2 border-white/25 group-hover:border-brandCyan shadow-2xl flex flex-col items-center justify-center transition-all">
+                <span class="text-[10px] font-mono font-bold tracking-widest text-brandCyan mb-1.5">${item.ratio}</span>
+                <button type="button" data-id="${item.id}"
+                        class="open-preview w-11 h-11 rounded-full bg-white text-obsidian group-hover:bg-brandCyan group-hover:scale-110 flex items-center justify-center shadow-lg transition-all"
+                        aria-label="Preview ${item.title}">
+                  <i class="fas fa-play text-xs ml-0.5"></i>
+                </button>
+                <span class="text-[10px] font-mono text-slate-400 mt-1.5">${item.duration}</span>
+              </div>
+
+              <!-- Aspect Ratio & Category Pills -->
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-obsidian/85 border border-white/10 text-[11px] font-medium text-slate-200">
+                ${item.categoryName}
+              </span>
+              <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-lg bg-brandCyan/15 border border-brandCyan/30 text-[11px] font-mono font-bold text-brandCyan">
+                ${item.ratio}
+              </span>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6">
+              <h3 class="font-display text-lg font-bold text-white group-hover:text-brandCyan transition-colors">
+                ${item.title}
+              </h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                ${item.summary}
+              </p>
+              <div class="mt-4 pt-3 border-t border-white/[0.07] text-xs text-slate-300 font-medium">
+                ${item.stack}
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Actions -->
+          <div class="px-6 pb-6 pt-1 flex items-center justify-between gap-3">
+            <button type="button" data-id="${item.id}"
+                    class="open-preview text-xs font-semibold text-white hover:text-brandCyan transition-colors inline-flex items-center gap-1.5 py-2">
+              <i class="fas fa-expand text-indigo-400"></i>
+              <span>Preview Specs</span>
+            </button>
+
+            <a href="${GOOGLE_DRIVE_PORTFOLIO}" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/[0.07] hover:bg-brandCyan hover:text-obsidian border border-white/10 text-xs font-bold text-white transition-all">
+              <span>Full Video</span>
+              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+          </div>
+        </article>
+      `).join("");
+
+      document.querySelectorAll(".open-preview").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const itemId = Number(btn.getAttribute("data-id"));
+          openModal(itemId);
+        });
+      });
+    }
+
+    // Category Filter Logic
+    filterTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        filterTabs.forEach(t => {
+          t.classList.remove("bg-brandIndigo", "text-white", "shadow-lg", "shadow-brandIndigo/25");
+          t.classList.add("bg-white/[0.05]", "text-slate-300");
+        });
+        tab.classList.remove("bg-white/[0.05]", "text-slate-300");
+        tab.classList.add("bg-brandIndigo", "text-white", "shadow-lg", "shadow-brandIndigo/25");
+        renderShowcase(tab.getAttribute("data-category"));
+      });
+    });
+
+    // Modal Logic
+    const modal = document.getElementById("preview-modal");
+    function openModal(id) {
+      const item = showcaseItems.find(x => x.id === id);
+      if (!item) return;
+      document.getElementById("modal-badge").textContent = `${item.ratio} • ${item.duration}`;
+      document.getElementById("modal-cat").textContent = item.categoryName;
+      document.getElementById("modal-title").textContent = item.title;
+      document.getElementById("modal-summary").textContent = item.summary;
+      document.getElementById("modal-stack").textContent = item.stack;
+      document.getElementById("modal-deliverables").textContent = `Deliverables: ${item.deliverables}`;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    document.getElementById("close-modal").addEventListener("click", closeModal);
+    document.getElementById("close-modal-btn").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // Toast Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = message;
+      toast.classList.remove("translate-y-24", "opacity-0");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("translate-y-24", "opacity-0");
+      }, 2800);
+    }
+
+    // Clipboard Copy Helper (Safe in iFrames & Mobile)
+    function copyToClipboard(text, label) {
+      const tempInput = document.createElement("textarea");
+      tempInput.value = text;
+      tempInput.style.position = "fixed";
+      tempInput.style.opacity = "0";
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+        showToast(`${label} copied: ${text}`);
+      } catch (err) {
+        showToast(`${label}: ${text}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Bind Copy Buttons
+    document.getElementById("hero-copy-email").addEventListener("click", () => {
+      copyToClipboard("nkehigiamusor@gmail.com", "Email");
+    });
+
+    document.getElementById("hero-copy-phone").addEventListener("click", () => {
+      copyToClipboard("08052219799", "Phone / WhatsApp");
+    });
+
+    document.querySelectorAll(".copy-trigger").forEach(btn => {
+      btn.addEventListener("click", () => {
+        copyToClipboard(btn.getAttribute("data-copy"), btn.getAttribute("data-label"));
+      });
+    });
+
+    // Service Card -> Preselect Service & Scroll to Brief Builder
+    document.querySelectorAll(".select-service-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const chosenService = btn.getAttribute("data-service");
+        const selectEl = document.getElementById("service-select");
+        selectEl.value = chosenService;
+        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+        showToast(`Selected "${chosenService}" in brief builder`);
+      });
+    });
+
+    // Brief Builder Helper
+    function buildBriefPayload() {
+      const name = document.getElementById("client-name").value.trim() || "Prospective Client";
+      const service = document.getElementById("service-select").value;
+      const notes = document.getElementById("brief-notes").value.trim() || "Looking to collaborate on an upcoming project.";
+      const selectedRatios = Array.from(document.querySelectorAll('input[name="ratios"]:checked'))
+        .map(el => el.value)
+        .join(", ") || "Flexible";
+
+      return {
+        name,
+        service,
+        ratios: selectedRatios,
+        notes,
+        formatted: `Hi Emmanuel,\n\nName / Brand: ${name}\nEngagement Type: ${service}\nDeliverable Ratios: ${selectedRatios}\n\nProject Brief:\n${notes}\n\nBest regards,\n${name}`
+      };
+    }
+
+    document.getElementById("brief-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const brief = buildBriefPayload();
+      const subject = encodeURIComponent(`Project Inquiry: ${brief.service} — ${brief.name}`);
+      const body = encodeURIComponent(brief.formatted);
+      showToast("Opening email draft to nkehigiamusor@gmail.com...");
+      window.location.href = `mailto:nkehigiamusor@gmail.com?subject=${subject}&body=${body}`;
+    });
+
+    document.getElementById("copy-brief-btn").addEventListener("click", () => {
+      const brief = buildBriefPayload();
+      copyToClipboard(brief.formatted, "Formatted project brief");
+    });
+
+    // Mobile Navigation Toggle
+    const mobileToggle = document.getElementById("mobile-toggle");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    mobileToggle.addEventListener("click", () => {
+      mobileDrawer.classList.toggle("hidden");
+    });
+
+    document.querySelectorAll(".mobile-link").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.add("hidden");
+      });
+    });
+
+    // Initialize
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+    renderShowcase("all");
+  </script>
+</body>
+</html>
